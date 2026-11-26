@@ -2312,6 +2312,24 @@ button {
     grid-template-columns: repeat(3, 1fr);
   }
 }
+.media-info {
+  font-size: 14px;
+  color: var(--text-60);
+}
+.industries-intro {
+  padding: 45px 0;
+}
+
+.industries-intro h2 {
+  margin-bottom: 20px;
+}
+
+.industries-intro p {
+  line-height: 1.8;
+  margin-bottom: 16px;
+  max-width: 900px;
+  font-size: 16px;
+}
 
 /* 19. Leadership page ====================================================== */
 .founder {
