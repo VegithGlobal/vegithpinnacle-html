@@ -2495,6 +2495,16 @@ button {
 }
 .leader__photo {
   position: relative;
+  overflow: hidden;
+  height: auto;
+  min-height: 0;
+}
+.leader__photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
 }
 .leader__name {
   position: absolute;
